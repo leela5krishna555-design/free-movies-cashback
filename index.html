@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Telugu Movies &amp; WinWin Cashback Super Hub</title>
+  <style>
+    :root {
+      --red: #b91c1c;
+      --green: #0f9d58;
+      --orange: #e65100;
+      --blue: #1a73e8;
+      --bg: #f1f5f9;
+      --card: #ffffff;
+      --text: #1e293b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+      background: var(--bg);
+      margin: 0;
+      padding: 14px;
+      color: var(--text);
+    }
+    .container { max-width: 640px; margin: auto; }
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+    .brand { font-weight: 800; font-size: 17.5px; color: #0f172a; }
+    .top-btns { display: flex; gap: 8px; }
+    .pill-btn {
+      background: #fff;
+      border: 1.5px solid var(--blue);
+      color: var(--blue);
+      padding: 6px 12px;
+      border-radius: 20px;
+      font-weight: bold;
+      font-size: 12.5px;
+      cursor: pointer;
+    }
+    .pill-btn.share {
+      background: var(--green);
+      border-color: var(--green);
+      color: #fff;
+    }
+    .mode-switch {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      background: #e2e8f0;
+      padding: 6px;
+      border-radius: 14px;
+      margin-bottom: 14px;
+    }
+    .mode-btn {
+      border: none;
+      padding: 11px 8px;
+      border-radius: 10px;
+      font-weight: 800;
+      font-size: 13.5px;
+      cursor: pointer;
+      background: transparent;
+      color: #334155;
+    }
+    .mode-btn.active-movie { background: var(--red); color: #fff; }
+    .mode-btn.active-cash { background: var(--green); color: #fff; }
+    header {
+      background: linear-gradient(135deg, #1e293b, #0f172a);
+      color: #fff;
+      padding: 18px 16px;
+      border-radius: 16px;
+      text-align: center;
+      margin-bottom: 14px;
+    }
+    header h1 { margin: 0 0 6px; font-size: 19.5px; line-height: 1.35; }
+    header p { margin: 0; font-size: 13px; opacity: 0.92; }
+    .promo-strip {
+      background: #fff7ed;
+      border: 1.5px solid #fdba74;
+      padding: 12px;
+      border-radius: 12px;
+      margin-bottom: 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .promo-strip span { font-size: 13px; font-weight: 700; color: #9a3412; }
+    .promo-strip button {
+      background: var(--orange);
+      color: #fff;
+      border: none;
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-weight: bold;
+      font-size: 12.5px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .card {
+      background: var(--card);
+      padding: 16px;
+      border-radius: 14px;
+      margin-bottom: 14px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+      border-left: 5px solid var(--red);
+    }
+    .card.cash { border-left-color: var(--green); }
+    .card.hot { border-left-color: var(--orange); background: #fffcf8; }
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 6px;
+      gap: 8px;
+    }
+    .card h3 { margin: 0; font-size: 16px; }
+    .badge {
+      background: #fee2e2;
+      color: #991b1b;
+      font-size: 11px;
+      font-weight: bold;
+      padding: 4px 8px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+    .badge.green { background: #dcfce7; color: #166534; }
+    .badge.orange { background: #ffedd5; color: #9a3412; }
+    .win-box {
+      background: #ecfdf5;
+      border: 1px dashed #10b981;
+      padding: 7px 10px;
+      border-radius: 8px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #065f46;
+      margin-bottom: 8px;
+    }
+    .desc { font-size: 13.5px; color: #475569; margin-bottom: 10px; line-height: 1.45; }
+    .meta {
+      font-size: 12px;
+      background: #f8fafc;
+      padding: 7px 10px;
+      border-radius: 8px;
+      margin-bottom: 12px;
+      color: #334155;
+    }
+    .btn {
+      display: block;
+      text-align: center;
+      background: var(--red);
+      color: #fff;
+      text-decoration: none;
+      padding: 11px;
+      border-radius: 8px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+    .btn.green { background: var(--green); }
+    .btn.orange { background: var(--orange); }
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: #64748b;
+      margin-top: 22px;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <div class="brand">🎬 Telugu Movies &amp; CashHub</div>
+      <div class="top-btns">
+        <button class="pill-btn share" onclick="shareApp()" data-te="షేర్" data-en="Share">షేర్</button>
+        <button class="pill-btn" onclick="toggleLang()" id="langBtn">English</button>
+      </div>
+    </div>
+
+    <div class="mode-switch">
+      <button class="mode-btn active-movie" id="btnMovies" onclick="switchSection('movies')" data-te="🎬 ఉచిత సినిమాలు &amp; OTT" data-en="🎬 Free Movies &amp; OTT">🎬 ఉచిత సినిమాలు &amp; OTT</button>
+      <button class="mode-btn" id="btnCash" onclick="switchSection('cash')" data-te="🎁 Win-Win క్యాష్‌బ్యాక్" data-en="🎁 Win-Win Cashback">🎁 Win-Win క్యాష్‌బ్యాక్</button>
+    </div>
+
+    <header>
+      <h1 data-te="లీగల్ ఉచిత సినిమాలు + ఇన్‌స్టంట్ UPI క్యాష్‌బ్యాక్" data-en="Legal Free Telugu Movies + Instant UPI Cashback">లీగల్ ఉచిత సినిమాలు + ఇన్‌స్టంట్ UPI క్యాష్‌బ్యాక్</h1>
+      <p data-te="పైరసీ లేకుండా ఉచితంగా తెలుగు సినిమాలు చూడండి &amp; ప్రతి ఆఫర్‌పై క్యాష్‌బ్యాక్ పొందండి." data-en="Watch legal free Telugu movies &amp; claim welcome cashback on verified apps.">పైరసీ లేకుండా ఉచితంగా తెలుగు సినిమాలు చూడండి &amp; ప్రతి ఆఫర్‌పై క్యాష్‌బ్యాక్ పొందండి.</p>
+    </header>
+
+    <div id="sectionMovies">
+      <div class="promo-strip">
+        <span data-te="🎁 ఉచిత ₹50–₹100 UPI &amp; షాపింగ్ క్యాష్‌బ్యాక్ బోనస్ కావాలా?" data-en="🎁 Want Free UPI &amp; Shopping Welcome Cashback?">🎁 ఉచిత ₹50–₹100 UPI &amp; షాపింగ్ క్యాష్‌బ్యాక్ బోనస్ కావాలా?</span>
+        <button onclick="switchSection('cash')" data-te="ఇప్పుడే పొందండి →" data-en="Claim Now →">ఇప్పుడే పొందండి →</button>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h3>🔥 ఈ వారం కొత్త తెలుగు OTT రిలీజ్‌లు</h3>
+          <span class="badge" data-te="వీకెండ్ గైడ్" data-en="Weekly Guide">వీకెండ్ గైడ్</span>
+        </div>
+        <div class="desc" data-te="Netflix, Prime Video, JioHotstar, ZEE5 మరియు aha లో ఈ వారం కొత్తగా స్ట్రీమ్ అవుతున్న తెలుగు సినిమాల పూర్తి సమాచారం." data-en="Check this week's latest Telugu releases streaming legally on Netflix, Prime Video, JioHotstar, ZEE5 &amp; aha.">Netflix, Prime Video, JioHotstar, ZEE5 మరియు aha లో ఈ వారం కొత్తగా స్ట్రీమ్ అవుతున్న తెలుగు సినిమాల పూర్తి సమాచారం.</div>
+        <div class="meta" data-te="📅 ప్రతి శుక్రవారం అప్‌డేట్ అవుతుంది" data-en="📅 Updated Every Friday">📅 ప్రతి శుక్రవారం అప్‌డేట్ అవుతుంది</div>
+        <a class="btn" id="linkOtt" href="#" target="_blank" rel="noopener noreferrer" data-te="ఈ వారం రిలీజ్‌లు చూడండి →" data-en="See Weekly Releases →">ఈ వారం రిలీజ్‌లు చూడండి →</a>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h3>aha — Watch Free తెలుగు సినిమాలు</h3>
+          <span class="badge" data-te="100% ఉచితం" data-en="100% Free">100% ఉచితం</span>
+        </div>
+        <div class="desc" data-te="సబ్‌స్క్రిప్షన్ లేకుండానే ఆహా యాప్‌లోని 'Watch Free' విభాగంలో ఎంపిక చేసిన తెలుగు సినిమాలను ఉచితంగా చూడండి." data-en="Watch selected Telugu movies legally for free with ads in aha's Watch Free section.">సబ్‌స్క్రిప్షన్ లేకుండానే ఆహా యాప్‌లోని 'Watch Free' విభాగంలో ఎంపిక చేసిన తెలుగు సినిమాలను ఉచితంగా చూడండి.</div>
+        <div class="meta" data-te="📺 అధికారిక ప్లాట్‌ఫారమ్ • యాడ్స్‌తో ఉచితం" data-en="📺 Official Platform • Free With Ads">📺 అధికారిక ప్లాట్‌ఫారమ్ • యాడ్స్‌తో ఉచితం</div>
+        <a class="btn" id="linkAha" href="#" target="_blank" rel="noopener noreferrer" data-te="aha లో ఉచితంగా చూడండి →" data-en="Watch Free on aha →">aha లో ఉచితంగా చూడండి →</a>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h3>YouTube అధికారిక పూర్తి తెలుగు సినిమాలు</h3>
+          <span class="badge" data-te="HD క్వాలిటీ" data-en="HD Quality">HD క్వాలిటీ</span>
+        </div>
+        <div class="desc" data-te="Telugu Filmnagar, Aditya Movies, Geetha Arts వంటి అధికారిక ఛానెల్స్‌లో వందలాది పూర్తి తెలుగు సినిమాలు." data-en="Hundreds of full-length official Telugu movies on verified studio YouTube channels.">Telugu Filmnagar, Aditya Movies, Geetha Arts వంటి అధికారిక ఛానెల్స్‌లో వందలాది పూర్తి తెలుగు సినిమాలు.</div>
+        <div class="meta" data-te="▶️ YouTube Official • వైరస్ &amp; పాప్-అప్స్ లేవు" data-en="▶️ YouTube Official • Zero Pop-ups">▶️ YouTube Official • వైరస్ &amp; పాప్-అప్స్ లేవు</div>
+        <a class="btn" id="linkYt" href="#" target="_blank" rel="noopener noreferrer" data-te="YouTube సినిమాలు చూడండి →" data-en="Watch YouTube Movies →">YouTube సినిమాలు చూడండి →</a>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h3>Amazon MX Player — ఉచిత తెలుగు సినిమాలు</h3>
+          <span class="badge" data-te="సబ్‌స్క్రిప్షన్ అవసరం లేదు" data-en="No Subscription">సబ్‌స్క్రిప్షన్ అవసరం లేదు</span>
+        </div>
+        <div class="desc" data-te="Amazon MX Player లో ఉచిత తెలుగు మరియు డబ్బింగ్ సినిమాలు సబ్‌స్క్రిప్షన్ లేకుండా చూడండి." data-en="Stream free Telugu and dubbed movies on Amazon MX Player without any subscription.">Amazon MX Player లో ఉచిత తెలుగు మరియు డబ్బింగ్ సినిమాలు సబ్‌స్క్రిప్షన్ లేకుండా చూడండి.</div>
+        <div class="meta" data-te="🔍 100% లీగల్ స్ట్రీమింగ్" data-en="🔍 100% Legal Streaming">🔍 100% లీగల్ స్ట్రీమింగ్</div>
