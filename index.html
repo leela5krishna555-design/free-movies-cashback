@@ -40,95 +40,18 @@
     footer { text-align: center; font-size: 12px; color: #64748b; margin-top: 20px; }
   </style>
 </head>
-<body>
-  <div class="box">
-    <div class="top">
-      <div class="logo">🎬 Telugu Movies &amp; CashHub</div>
-      <div class="btns">
-        <button class="pill sh" onclick="shareIt()" data-te="షేర్" data-en="Share">షేర్</button>
-        <button class="pill" onclick="flipLang()" id="lBtn">English</button>
-      </div>
-    </div>
-    <div class="tabs">
-      <button class="tab m-on" id="tMov" onclick="showTab('m')" data-te="🎬 ఉచిత సినిమాలు &amp; OTT" data-en="🎬 Free Movies &amp; OTT">🎬 ఉచిత సినిమాలు &amp; OTT</button>
-      <button class="tab" id="tCash" onclick="showTab('c')" data-te="🎁 Win-Win క్యాష్‌బ్యాక్" data-en="🎁 Win-Win Cashback">🎁 Win-Win క్యాష్‌బ్యాక్</button>
-    </div>
-    <header>
-      <h1 data-te="లీగల్ ఉచిత సినిమాలు + ఇన్‌స్టంట్ UPI క్యాష్‌బ్యాక్" data-en="Legal Free Movies + Instant UPI Cashback">లీగల్ ఉచిత సినిమాలు + ఇన్‌స్టంట్ UPI క్యాష్‌బ్యాక్</h1>
-      <p data-te="పైరసీ లేకుండా సినిమాలు చూడండి &amp; ప్రతి ఆఫర్‌పై బోనస్ పొందండి." data-en="Stream legal movies &amp; claim welcome cashback on verified apps.">పైరసీ లేకుండా సినిమాలు చూడండి &amp; ప్రతి ఆఫర్‌పై బోనస్ పొందండి.</p>
-    </header>
-    <div id="secM">
-      <div class="strip">
-        <span data-te="🎁 ఉచిత UPI &amp; షాపింగ్ క్యాష్‌బ్యాక్ కావాలా?" data-en="🎁 Want Free UPI &amp; Shopping Cashback?">🎁 ఉచిత UPI &amp; షాపింగ్ క్యాష్‌బ్యాక్ కావాలా?</span>
-        <button onclick="showTab('c')" data-te="ఇప్పుడే పొందండి →" data-en="Claim Now →">ఇప్పుడే పొందండి →</button>
-      </div>
-      <div class="card">
-        <div class="row"><h3>🔥 ఈ వారం కొత్త తెలుగు OTT రిలీజ్‌లు</h3><span class="tag" data-te="వీకెండ్ గైడ్" data-en="Weekly">వీకెండ్ గైడ్</span></div>
-        <div class="desc" data-te="Netflix, Prime Video, JioHotstar, ZEE5, aha లో కొత్త తెలుగు రిలీజ్‌లు చూడండి." data-en="Latest Telugu releases on Netflix, Prime Video, JioHotstar, ZEE5 &amp; aha.">Netflix, Prime Video, JioHotstar, ZEE5, aha లో కొత్త తెలుగు రిలీజ్‌లు చూడండి.</div>
-        <a class="go" id="uOtt" href="#" target="_blank" rel="noopener noreferrer" data-te="రిలీజ్‌లు చూడండి →" data-en="See Releases →">రిలీజ్‌లు చూడండి →</a>
-      </div>
-      <div class="card">
-        <div class="row"><h3>aha — Watch Free తెలుగు సినిమాలు</h3><span class="tag" data-te="100% ఉచితం" data-en="Free">100% ఉచితం</span></div>
-        <div class="desc" data-te="సబ్‌స్క్రిప్షన్ లేకుండా ఆహా Watch Free విభాగంలో ఉచిత తెలుగు సినిమాలు చూడండి." data-en="Stream selected Telugu movies free with ads in aha Watch Free.">సబ్‌స్క్రిప్షన్ లేకుండా ఆహా Watch Free విభాగంలో ఉచిత తెలుగు సినిమాలు చూడండి.</div>
-        <a class="go" id="uAha" href="#" target="_blank" rel="noopener noreferrer" data-te="aha లో చూడండి →" data-en="Watch on aha →">aha లో చూడండి →</a>
-      </div>
-      <div class="card">
-        <div class="row"><h3>YouTube అధికారిక పూర్తి తెలుగు సినిమాలు</h3><span class="tag" data-te="HD ఉచితం" data-en="HD Free">HD ఉచితం</span></div>
-        <div class="desc" data-te="అధికారిక స్టూడియో ఛానెల్స్‌లో వందలాది పూర్తి తెలుగు సినిమాలు." data-en="Full-length official Telugu movies on verified YouTube channels.">అధికారిక స్టూడియో ఛానెల్స్‌లో వందలాది పూర్తి తెలుగు సినిమాలు.</div>
-        <a class="go" id="uYt" href="#" target="_blank" rel="noopener noreferrer" data-te="YouTube లో చూడండి →" data-en="Watch on YouTube →">YouTube లో చూడండి →</a>
-      </div>
-      <div class="card">
-        <div class="row"><h3>Amazon MX Player — ఉచిత సినిమాలు</h3><span class="tag" data-te="ఉచితం" data-en="Free">ఉచితం</span></div>
-        <div class="desc" data-te="Amazon MX Player లో ఉచిత తెలుగు &amp; డబ్బింగ్ సినిమాలు చూడండి." data-en="Watch free Telugu and dubbed movies on Amazon MX Player.">Amazon MX Player లో ఉచిత తెలుగు &amp; డబ్బింగ్ సినిమాలు చూడండి.</div>
-        <a class="go" id="uMx" href="#" target="_blank" rel="noopener noreferrer" data-te="MX Player ఓపెన్ చేయండి →" data-en="Open MX Player →">MX Player ఓపెన్ చేయండి →</a>
-      </div>
-    </div>
-    <div id="secC" style="display:none;">
-      <div class="card h">
-        <div class="row"><h3>1. Navi UPI &amp; Digital Gold బోనస్</h3><span class="tag o" data-te="🔥 ఇద్దరికీ బోనస్" data-en="🔥 Two-Way">🔥 ఇద్దరికీ బోనస్</span></div>
-        <div class="win" data-te="🎁 మీ బోనస్: ₹10 – ₹100 ఇన్‌స్టంట్ UPI క్యాష్‌బ్యాక్" data-en="🎁 Bonus: ₹10 – ₹100 Instant UPI Cashback">🎁 మీ బోనస్: ₹10 – ₹100 ఇన్‌స్టంట్ UPI క్యాష్‌బ్యాక్</div>
-        <div class="desc" data-te="మొదటి ₹1 UPI పేమెంట్ లేదా ₹10 డిజిటల్ గోల్డ్ కొనుగోలుతో బ్యాంక్ క్యాష్‌బ్యాక్ పొందండి." data-en="Make first ₹1 UPI payment or ₹10 digital gold buy for instant bank cashback.">మొదటి ₹1 UPI పేమెంట్ లేదా ₹10 డిజిటల్ గోల్డ్ కొనుగోలుతో బ్యాంక్ క్యాష్‌బ్యాక్ పొందండి.</div>
-        <a class="go o" id="uNavi" href="#" target="_blank" rel="noopener noreferrer" data-te="Navi బోనస్ పొందండి →" data-en="Claim Navi Bonus →">Navi బోనస్ పొందండి →</a>
-      </div>
-      <div class="card h">
-        <div class="row"><h3>2. Paytm UPI క్యాష్‌బ్యాక్ ఆఫర్</h3><span class="tag o" data-te="⚡ ₹1 ఆఫర్" data-en="⚡ ₹1 Offer">⚡ ₹1 ఆఫర్</span></div>
-        <div class="win" data-te="🎁 మీ బోనస్: మొదటి ₹1 UPI పేమెంట్‌పై క్యాష్‌బ్యాక్" data-en="🎁 Bonus: Cashback on First ₹1 UPI Transfer">🎁 మీ బోనస్: మొదటి ₹1 UPI పేమెంట్‌పై క్యాష్‌బ్యాక్</div>
-        <div class="desc" data-te="Paytm ఓపెన్ చేసి UPI ద్వారా మొదటి ₹1 పంపగానే మీ బ్యాంక్ ఖాతాలో రివార్డ్ జమ అవుతుంది." data-en="Link UPI on Paytm and send ₹1 to unlock instant bank cashback.">Paytm ఓపెన్ చేసి UPI ద్వారా మొదటి ₹1 పంపగానే మీ బ్యాంక్ ఖాతాలో రివార్డ్ జమ అవుతుంది.</div>
-        <a class="go o" id="uPaytm" href="#" target="_blank" rel="noopener noreferrer" data-te="Paytm బోనస్ పొందండి →" data-en="Claim Paytm Bonus →">Paytm బోనస్ పొందండి →</a>
-      </div>
-      <div class="card c">
-        <div class="row"><h3>3. CashKaro షాపింగ్ క్యాష్‌బ్యాక్</h3><span class="tag g" data-te="సైన్-అప్ బోనస్" data-en="Sign-Up Bonus">సైన్-అప్ బోనస్</span></div>
-        <div class="win" data-te="🎁 మీ బోనస్: వెల్‌కమ్ బోనస్ + Flipkart/Amazon క్యాష్‌బ్యాక్" data-en="🎁 Bonus: Welcome Bonus + Flipkart/Amazon Cashback">🎁 మీ బోనస్: వెల్‌కమ్ బోనస్ + Flipkart/Amazon క్యాష్‌బ్యాక్</div>
-        <div class="desc" data-te="Flipkart, Amazon, Myntra షాపింగ్ &amp; OTT ప్లాన్‌లపై అదనపు క్యాష్‌బ్యాక్ పొందండి." data-en="Earn extra real cashback on Flipkart, Amazon &amp; OTT deals.">Flipkart, Amazon, Myntra షాపింగ్ &amp; OTT ప్లాన్‌లపై అదనపు క్యాష్‌బ్యాక్ పొందండి.</div>
-        <a class="go g" id="uCash" href="#" target="_blank" rel="noopener noreferrer" data-te="CashKaro బోనస్ పొందండి →" data-en="Claim CashKaro Bonus →">CashKaro బోనస్ పొందండి →</a>
-      </div>
-      <div class="card c">
-        <div class="row"><h3>4. Prime Opinion పెయిడ్ సర్వేలు</h3><span class="tag g" data-te="వెల్‌కమ్ పాయింట్లు" data-en="Welcome Points">వెల్‌కమ్ పాయింట్లు</span></div>
-        <div class="win" data-te="🎁 మీ బోనస్: ఫ్రీ సైన్-అప్ పాయింట్లు + వేగవంతమైన విత్‌డ్రా" data-en="🎁 Bonus: Free Sign-Up Points + Fast Cashout">🎁 మీ బోనస్: ఫ్రీ సైన్-అప్ పాయింట్లు + వేగవంతమైన విత్‌డ్రా</div>
-        <div class="desc" data-te="5–10 నిమిషాల సర్వేలు పూర్తి చేసి PayPal లేదా Amazon/Flipkart వోచర్లు పొందండి." data-en="Finish quick surveys for PayPal cash or Amazon/Flipkart vouchers.">5–10 నిమిషాల సర్వేలు పూర్తి చేసి PayPal లేదా Amazon/Flipkart వోచర్లు పొందండి.</div>
-        <a class="go g" id="uPrime" href="#" target="_blank" rel="noopener noreferrer" data-te="Prime Opinion లో జాయిన్ అవ్వండి →" data-en="Join Prime Opinion →">Prime Opinion లో జాయిన్ అవ్వండి →</a>
-      </div>
-      <div class="card c">
-        <div class="row"><h3>5. Freecash మొబైల్ గేమ్స్ &amp; టాస్క్‌లు</h3><span class="tag g" data-te="🎮 గేమ్స్ &amp; రివార్డులు" data-en="🎮 Play &amp; Earn">🎮 గేమ్స్ &amp; రివార్డులు</span></div>
-        <div class="win" data-te="🎁 మీ బోనస్: సైన్-అప్ కాగానే ఫ్రీ రివార్డ్ బాక్స్" data-en="🎁 Bonus: Free Sign-Up Bonus Case">🎁 మీ బోనస్: సైన్-అప్ కాగానే ఫ్రీ రివార్డ్ బాక్స్</div>
-        <div class="desc" data-te="మొబైల్ గేమ్స్ ఆడటం &amp; యాప్ టాస్క్‌లు పూర్తి చేయడం ద్వారా కాయిన్స్ గెలుచుకోండి." data-en="Play games and complete app offers to earn coins and gift cards.">మొబైల్ గేమ్స్ ఆడటం &amp; యాప్ టాస్క్‌లు పూర్తి చేయడం ద్వారా కాయిన్స్ గెలుచుకోండి.</div>
-        <a class="go g" id="uFree" href="#" target="_blank" rel="noopener noreferrer" data-te="Freecash లో జాయిన్ అవ్వండి →" data-en="Join Freecash →">Freecash లో జాయిన్ అవ్వండి →</a>
-      </div>
-    </div>
-    <footer data-te="గమనిక: మేము సినిమాలను హోస్ట్ చేయము. అన్ని లింక్‌లు అధికారిక OTT &amp; రెఫరల్ ఆఫర్లకు దారితీస్తాయి." data-en="Disclaimer: We do not host movies. All links go to official platforms &amp; referral offers.">గమనిక: మేము సినిమాలను హోస్ట్ చేయము. అన్ని లింక్‌లు అధికారిక OTT &amp; రెఫరల్ ఆఫర్లకు దారితీస్తాయి.</footer>
-  </div>
   <script>
     const p = ['h','t','t','p','s',':','/','/'].join('');
     const map = {
-      uOtt: p + 'https://ottplay.com',
-      uAha: p + 'www.aha.video/watch-for-free',
-      uYt: p + 'https://youtube.com',
+      uOtt: p + ['www.ottplay.com','telugu','movies'].join('/'),
+      uAha: p + ['www.aha.video','watch-for-free'].join('/'),
+      uYt: p + ['www.youtube.com','results?search_query=telugu+full+movies+official+hd'].join('/'),
       uMx: p + 'www.mxplayer.in/',
-      uNavi: p + 'https://navi.com',
+      uNavi: p + ['r.navi.com','br2DfC'].join('/'),
       uPaytm: p + 'p.paytm.me/xCTH/bukgby7j?utmt=122313',
       uCash: p + 'cashk.app.link/e7QEdTsc68b',
-      uPrime: p + 'https://primeopinion.com',
-      uFree: p + 'https://freecash.com'
+      uPrime: p + ['primeopinion.com','register?ref=a3875e2b-2617-4938-a360-b9da6fbc368a'].join('/'),
+      uFree: p + ['freecash.com','r','3GMJNV'].join('/')
     };
     Object.keys(map).forEach(k => { const e = document.getElementById(k); if (e) e.href = map[k]; });
     let lg = 'te';
@@ -140,3 +63,13 @@
     }
     function flipLang() {
       lg = lg === 'te' ? 'en' : 'te';
+      document.getElementById('lBtn').innerText = lg === 'te' ? 'English' : 'తెలుగు';
+      document.querySelectorAll('[data-te]').forEach(e => e.innerText = e.getAttribute('data-' + lg));
+    }
+    function shareIt() {
+      const m = (lg === 'te' ? 'ఉచిత తెలుగు సినిమాలు & క్యాష్‌బ్యాక్ ఆఫర్లు: ' : 'Free Telugu movies & cashback offers: ') + location.href;
+      navigator.share ? navigator.share({ title: 'Telugu Movies & CashHub', text: m, url: location.href }) : window.open(p + 'https://whatsapp.com' + encodeURIComponent(m), '_blank');
+    }
+  </script>
+</body>
+</html>
